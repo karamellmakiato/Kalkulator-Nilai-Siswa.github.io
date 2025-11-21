@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content=device-width, initial-scale="1.0">
+    <title>Kalkulator Nilai Siswa</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="square sq1"></div>
+    <div class="square sq2"></div>
+    <div class="square sq3"></div>
+    <div class="square sq4"></div>
+    <div class="square sq5"></div>
+
+    <div class="container">
+        <h2>Kalkulator Nilai Siswa</h2>
+
+        <div class="input-group">
+            <label>Nilai Tugas (30%)</label>
+            <input type="number" id="tugas" placeholder="0 - 100">
+        </div>
+
+        <div class="input-group">
+            <label>Nilai UTS (30%)</label>
+            <input type="number" id="uts" placeholder="0 - 100">
+        </div>
+
+        <div class="input-group">
+            <label>Nilai UAS (40%)</label>
+            <input type="number" id="uas" placeholder="0 - 100">
+        </div>
+
+        <div class="input-group">
+            <label>KKM</label>
+            <input type="number" id="kkm" value="75">
+        </div>
+
+        <button onclick="hitungNilai()">Hitung Nilai</button>
+
+        <div id="hasil"></div>
+    </div>
+
+    <img src="study2.png" class="chibi-static">
+    <img src="v3.png" class="chibi-float">
+    <img src="rprt.png" class="report-card">
+    <img src="lulus.png" class="chibi lulus-yay">
+    <img src="tdk lulus.png" class="chibi tdk-lulus">
+
+    <script src="script.js"></script>
+</body>
+</html>

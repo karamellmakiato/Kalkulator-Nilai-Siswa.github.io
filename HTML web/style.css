@@ -1,0 +1,130 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #d5f2f7;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+.container {
+    background: white;
+    padding: 25px;
+    width: 320px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    background: #4a76fd;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2f5af0;
+}
+
+#hasil {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.square {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border: 2px solid #7fa8ff;
+    opacity: 0.4;
+    animation: spin 10s linear infinite;
+    z-index: -1;
+}
+
+.sq1 { top: 20%; left: 10%; }
+.sq2 { top: 70%; right: 20%; animation-duration: 14s; }
+.sq3 { top: 10%; left: 70%; animation-duration: 8s; }
+.sq4 { top: 90%; right: 40%; animation-duration: 5s; }
+.sq5 { top: 50%; left: 90%; animation-duration: 9s; }
+
+@keyframes spin {
+    0% { transform: rotate(0deg) translateY(0px); }
+    50% { transform: rotate(180deg) translateY(20px); }
+    100% { transform: rotate(360deg) translateY(0px); }
+}
+
+.chibi-float {
+    position: absolute;
+    width: 200px;
+    bottom: 0;
+    left: 20px;
+    animation: softfloat 4s ease-in-out infinite;
+    z-index: -1;
+}
+
+@keyframes softfloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+.chibi-static {
+    position: absolute;
+    width: 300px;
+    bottom: 0;
+    right: 0;
+    z-index: -1;
+}
+
+.report-card {
+    position: absolute;
+    width: 120px;
+    top: 0;
+    left: 0;
+    transform: rotate(-15deg);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.chibi {
+    position: absolute;
+    width: 200px;
+    right: 25%;
+    bottom: 0;
+    pointer-events: none;
+    z-index: 10;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.chibi.show {
+    opacity: 1;
+    transform: translateY(0);
+}
